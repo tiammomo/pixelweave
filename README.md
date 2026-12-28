@@ -1,5 +1,7 @@
 # PixelWeave · 图像处理
 
+**[用户使用指南](docs/USER_GUIDE.md)** · [做出第一张透明图片](docs/USER_GUIDE.md#做出第一张透明图片) · [常见问题](docs/USER_GUIDE.md#常见问题排查)
+
 在浏览器里处理本地图像，对照滤镜效果并检查像素变化。
 
 ![PixelWeave 界面](docs/preview.png)
